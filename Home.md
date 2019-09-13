@@ -6,11 +6,13 @@ To achieve ideal result for cell detection and cell classification with reduced 
 Script here.
 ### Step 2: 
 Create a text file with z-consecutive list of image paths for each channel, which can be used to load image files with ease in later steps.
-create file list for red channel files (ch02)
-using find /somewhere/ -name \*ch00.tif | sort > somefile_ch02.txt
-find /media/rancze/RanczLabTV1/TLX_tomato_Rob_SWC/stitchedImages_100/2/ -name
-\*.tif | sort >
-/media/rancze/RanczLabTV1/TLX_tomato_Rob_SWC/stitchedImages_100/2/ch02.txt
+`find /somewhere/ -name \*ch00.tif | sort > somefile_ch02.txt`
+
+**Example**
+**create file list for red channel files (ch02)**
+
+`find /media/rancze/RanczLabTV1/TLX_tomato_Rob_SWC/stitchedImages_100/2/ -name \*.tif | sort > /media/rancze/RanczLabTV1/TLX_tomato_Rob_SWC/stitchedImages_100/2/ch02.txt`
+
 ## 2, cell detection (red channel)
 Before proceeding, open a terminal, set the use limit of system resources
 Check current system limit

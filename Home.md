@@ -7,7 +7,9 @@ Script here.
 ### Step 2: 
 Create a text file with z-consecutive list of image paths for each channel, which can be used to load image files with ease in later steps.
 
-`find /somewhere/ -name \*ch00.tif | sort > somefile_ch02.txt`
+```python
+find /somewhere/ -name \*ch00.tif | sort > somefile_ch02.txt
+```
 
 **Example**
 **create file list for red channel files (ch02)**
@@ -21,7 +23,9 @@ Before proceeding, open a terminal, set the use limit of system resources
 
 Check current system limit
 
-`ulimit –Sn`
+```python
+ulimit –Sn
+```
 
 system return: 1024
 
@@ -49,7 +53,9 @@ For 1.2 mm/pixel images with noise background, due to bad perfusion, high laser 
 
 `cd ~/code/n_count_python/n_count_python`
 
-```python3 main.py '/media/rancze/RanczLabTV1/final_analysis/BRAC3859_1c_analysis/BRAC3859_1c_gaussian1pixel/2/ch02.txt' /media/rancze/RanczLabTV1/final_analysis/BRAC3859_1c_analysis/n_count_python_ch02_2/ --soma-diameter 14 --ball-xy-size 7 --ball-overlap-fraction 0.75 --n-free-cpus 2 ```
+```python
+python3 main.py '/media/rancze/RanczLabTV1/final_analysis/BRAC3859_1c_analysis/BRAC3859_1c_gaussian1pixel/2/ch02.txt' /media/rancze/RanczLabTV1/final_analysis/BRAC3859_1c_analysis/n_count_python_ch02_2/ --soma-diameter 14 --ball-xy-size 7 --ball-overlap-fraction 0.75 --n-free-cpus 2 
+```
 
 ### Step 2: 
 scale candidate cell coordinates to 1um/pixel for cube extraction and classification.
@@ -64,7 +70,9 @@ niftynet cell classification
 Feed the candidate cell cubes to trained neural network for cell classification. Output is .xml file with noncells in Type1 category, cells in Type2 category.
 ```cd ~/niftynet/tools/niftynet_cell_count/ ```
 
-```python3 run_all.py /my/brain/directory/cubes/class_1 0 1 --out-file /my/brain/directory/classification.xml```
+```python
+python3 run_all.py /my/brain/directory/cubes/class_1 0 1 --out-file /my/brain/directory/classification.xml
+```
 
 ## 3, cell detection (green channel)
 ### Step 1: 
@@ -73,7 +81,9 @@ For instance: only detect candidate cells from image 500-800.
 
 ```cd ~/code/n_count_python/n_count_python```
 
-```python3 main.py '/media/rancze/RanczLabTV1/final_analysis/BRAC3859_1c_analysis/BRAC3859_1c_gaussian1pixel/2/ch02.txt' /media/rancze/RanczLabTV1/final_analysis/BRAC3859_1c_analysis/n_count_python_ch02_2/ --soma-diameter 14 --ball-xy-size 7 --ball-overlap-fraction 0.75 --n-free-cpus 2 –start-plane 500 –end-plane 800```
+```python
+python3 main.py '/media/rancze/RanczLabTV1/final_analysis/BRAC3859_1c_analysis/BRAC3859_1c_gaussian1pixel/2/ch02.txt' /media/rancze/RanczLabTV1/final_analysis/BRAC3859_1c_analysis/n_count_python_ch02_2/ --soma-diameter 14 --ball-xy-size 7 --ball-overlap-fraction 0.75 --n-free-cpus 2 –start-plane 500 –end-plane 800
+```
 
 ### Step 2: 
 scale candidate cell coordinates to 1mm/pixel for cube extraction and classification, using provided script. Same as **Step2 in cell detection (red channel)**.
@@ -89,4 +99,6 @@ Same as Step 3-4 in cell detection (red channel).
 
 aMap package is used for anatomical segmentation of mouse brain samples.
 
-```python3 main.py '/media/rancze/RanczLabTV1/final_analysis/ERAA10_4h_analysis/ERAA10_4h_gaussian1pixel/4/ch04.txt' ERAA10_4h /media/rancze/RanczLabTV1/final_analysis/ERAA10_4h_analysis/ERAA10_4h_amap -x 0.0012 -y 0.0012 -z 0.005 --flip-x --preprocess --load-parallel --left-right --generate-outlines --save-unfiltered –r```
+```python
+python3 main.py '/media/rancze/RanczLabTV1/final_analysis/ERAA10_4h_analysis/ERAA10_4h_gaussian1pixel/4/ch04.txt' ERAA10_4h /media/rancze/RanczLabTV1/final_analysis/ERAA10_4h_analysis/ERAA10_4h_amap -x 0.0012 -y 0.0012 -z 0.005 --flip-x --preprocess --load-parallel --left-right --generate-outlines --save-unfiltered –r
+```

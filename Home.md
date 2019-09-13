@@ -6,6 +6,7 @@ To achieve ideal result for cell detection and cell classification with reduced 
 Script here.
 ### Step 2: 
 Create a text file with z-consecutive list of image paths for each channel, which can be used to load image files with ease in later steps.
+
 `find /somewhere/ -name \*ch00.tif | sort > somefile_ch02.txt`
 
 **Example**
@@ -15,14 +16,18 @@ Create a text file with z-consecutive list of image paths for each channel, whic
 
 ## 2, cell detection (red channel)
 Before proceeding, open a terminal, set the use limit of system resources
+
 Check current system limit
-ulimit –Sn
+`ulimit –Sn`
 system return: 1024
+
 change system limit
-ulimit –n 4096
+`ulimit –n 4096`
+
 verify system limit
-ulimit –Sn
+`ulimit –Sn`
 system return: 4096 
+
 Use the same terminal with updated system limit for the following steps.
 ### Step 1: 
 Use red channel as image source, give parameters ‘--soma-diameter’ and ‘--ball-xy-size’ appropriate numbers, based on image resolution, and background noise level. The result is a .xml file containing all candidate cell coordinates.

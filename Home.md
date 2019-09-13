@@ -12,7 +12,9 @@ Create a text file with z-consecutive list of image paths for each channel, whic
 **Example**
 **create file list for red channel files (ch02)**
 
-```find /media/rancze/RanczLabTV1/TLX_tomato_Rob_SWC/stitchedImages_100/2/ -name \*.tif | sort > /media/rancze/RanczLabTV1/TLX_tomato_Rob_SWC/stitchedImages_100/2/ch02.txt```
+```python
+find /media/rancze/RanczLabTV1/TLX_tomato_Rob_SWC/stitchedImages_100/2/ -name \*.tif | sort > /media/rancze/RanczLabTV1/TLX_tomato_Rob_SWC/stitchedImages_100/2/ch02.txt
+```
 
 ## 2, cell detection (red channel)
 Before proceeding, open a terminal, set the use limit of system resources

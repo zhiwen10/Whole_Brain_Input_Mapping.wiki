@@ -1,5 +1,5 @@
 
-# A, cell coordinates in 3D and brain atlas registration
+# Cell coordinates in 3D and brain atlas registration
 ## 1, image preprocessing
 ### Step 1: 
 To achieve ideal result for cell detection and cell classification with reduced image noise, stitched images were first filtered with a Gaussian blur (sigma = 1) using Fiji (ImageJ 1.52e) with recursive batch process Macro script.

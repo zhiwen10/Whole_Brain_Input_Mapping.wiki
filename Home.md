@@ -64,9 +64,8 @@ Use the detected candidate cell coordinates in the last step to extract candidat
 ### Step 4: 
 niftynet cell classification
 Feed the candidate cell cubes to trained neural network for cell classification. Output is .xml file with noncells in Type1 category, cells in Type2 category.
-```cd ~/niftynet/tools/niftynet_cell_count/ ```
-
 <div class="highlight highlight-source-shell"><pre>
+<span class="pl-c1">cd</span> <span class="pl-k">~</span>/niftynet/tools/niftynet_cell_count/
 python3 run_all.py /my/brain/directory/cubes/class_1 0 1 --out-file /my/brain/directory/classification.xml</pre></div> 
 
 ## 3, cell detection (green channel)

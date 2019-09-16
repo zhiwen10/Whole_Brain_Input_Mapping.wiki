@@ -46,10 +46,8 @@ For 1.2 um/pixel images, ‘--soma-diameter’ use 2/1.2*8 =13.33 ~=14.
 ‘--ball-xy-size’ use 2/1.2*5 = 8.33 ~=7 or 9 (use odd number).
 
 For 1.2 mm/pixel images with noise background, due to bad perfusion, high laser power, etc, use higher parameters, such as ‘--soma-diameter’ 20, ‘--ball-xy-size’ 11.
-
-`cd ~/code/n_count_python/n_count_python`
-
 <div class="highlight highlight-source-shell"><pre>
+<span class="pl-c1">cd</span> <span class="pl-k">~</span>/code/n_count_python/n_count_python
 python3 main.py '/media/rancze/RanczLabTV1/final_analysis/BRAC3859_1c_analysis/BRAC3859_1c_gaussian1pixel/2/ch02.txt' /media/rancze/RanczLabTV1/final_analysis/BRAC3859_1c_analysis/n_count_python_ch02_2/ --soma-diameter 14 --ball-xy-size 7 --ball-overlap-fraction 0.75 --n-free-cpus 2</pre></div> 
 
 
@@ -73,9 +71,8 @@ python3 run_all.py /my/brain/directory/cubes/class_1 0 1 --out-file /my/brain/di
 same procedure as Step 1 in cell detection (red channel), but with only images containing green cells. 
 For instance: only detect candidate cells from image 500-800.
 
-```cd ~/code/n_count_python/n_count_python```
-
 <div class="highlight highlight-source-shell"><pre>
+<span class="pl-c1">cd</span> <span class="pl-k">~</span>/code/n_count_python/n_count_python
 python3 main.py '/media/rancze/RanczLabTV1/final_analysis/BRAC3859_1c_analysis/BRAC3859_1c_gaussian1pixel/2/ch02.txt' /media/rancze/RanczLabTV1/final_analysis/BRAC3859_1c_analysis/n_count_python_ch02_2/ --soma-diameter 14 --ball-xy-size 7 --ball-overlap-fraction 0.75 --n-free-cpus 2 –start-plane 500 –end-plane 800</pre></div> 
 
 

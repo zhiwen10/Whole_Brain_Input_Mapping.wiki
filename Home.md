@@ -10,6 +10,7 @@ Create a text file with z-consecutive list of image paths for each channel, whic
 find /somewhere/ -name \*ch00.tif | sort > somefile_ch02.txt</pre></div>
 
 **Example**
+
 **create file list for red channel files (ch02)**
 
 <div class="highlight highlight-source-shell"><pre>

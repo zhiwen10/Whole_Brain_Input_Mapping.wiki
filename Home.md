@@ -1,4 +1,11 @@
+# Experiment description
+
+Mouse brains were infected with monosynaptic tracing N2c rabies virus, targeting either V1 or PM layer5 neurons in the visual cortex. Starter cells were labeled with green GFP, while input cells were labeled with red mCherry. After perfusion, brains samples were harvested, embedded using 4-5% agarose gel in 0.1M PB, and imaged using serial two-photon tomography.
+
+In general, 40 um physical sections were cut in coronal section, followed by imaging of 8 optical planes at the depth of every 5 um with 1.2 um x 1.2 um resolution, without line averaging (around 12 hours to process one sample, generating 1TB data). Three channels were generated during the process, with red in channel 2, green in channel 3, blue auto-fluorescence in channel 4. Image tiles for each channel were stitched with Matlab script StitchIt (https://github.com/SainsburyWellcomeCentre/StitchIt).
+
 # Cell coordinates in 3D and brain atlas registration
+
 ## 1, image preprocessing
 ### Step 1: 
 To achieve ideal result for cell detection and cell classification with reduced image noise, stitched images were first filtered with a Gaussian blur (sigma = 1) using Fiji (ImageJ 1.52e) with recursive batch process Macro script.

@@ -61,7 +61,7 @@ python3 main.py '/media/rancze/RanczLabTV1/final_analysis/BRAC3859_1c_analysis/B
 
 ### Step 2: 
 scale candidate cell coordinates to 1um/pixel for cube extraction and classification.
-Script here.
+[Script here (cell_count_analysis installation required)](https://github.com/zhiwen10/Whole_Brain_Input_Mapping/blob/master/xml_scale.py)
 
 ### Step 3: 
 Cube extraction.
@@ -89,7 +89,7 @@ scale candidate cell coordinates to 1mm/pixel for cube extraction and classifica
 
 In addition, transform candidate cell coordinates from z to z+499. The first image used to extract candidate cells was counted as z=1 in the xml file. However, in the whole brain section series, it is actually z=1+499. X, Y values do not change.
 
-Script here.
+[Script here.](https://github.com/zhiwen10/Whole_Brain_Input_Mapping/blob/master/green_channel_z_convert.m)
 
 ### Step 3-4: 
 Same as Step 3-4 in cell detection (red channel). 

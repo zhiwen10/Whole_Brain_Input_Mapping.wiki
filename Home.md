@@ -9,7 +9,7 @@ In general, 40 um physical sections were cut in coronal section, followed by ima
 ## 1, image preprocessing
 ### Step 1: 
 To achieve ideal result for cell detection and cell classification with reduced image noise, stitched images were first filtered with a Gaussian blur (sigma = 1) using Fiji (ImageJ 1.52e) with recursive batch process Macro script.
-Script here.
+[ImageJ/Fiji Script](https://github.com/zhiwen10/Whole_Brain_Input_Mapping/blob/master/Macro.ijm)
 ### Step 2: 
 Create a text file with z-consecutive list of image paths for each channel, which can be used to load image files with ease in later steps.
 

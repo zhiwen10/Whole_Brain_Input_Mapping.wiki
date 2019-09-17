@@ -14,7 +14,7 @@ To achieve ideal result for cell detection and cell classification with reduced 
 Create a text file with z-consecutive list of image paths for each channel, which can be used to load image files with ease in later steps.
 
 <div class="highlight highlight-source-shell"><pre>
-find /somewhere/ -name \*ch00.tif | sort > somefile_ch02.txt</pre></div>
+find /somewhere/ -name \*.tif | sort > somefile_ch02.txt</pre></div>
 
 **Example**
 
